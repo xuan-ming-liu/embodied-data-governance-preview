@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="具身数据治理：轨迹检索、多模态预览、规则检查与来源追溯。"
+    />
+    <meta name="theme-color" content="#182c4c" />
+    <title>具身数据治理 · 数据工作台</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot">
+        <h1>具身数据治理</h1>
+        <p>正在打开工作区…如未加载，请通过 HTTP 服务访问。</p>
+      </div>
+    </div>
+    <noscript>此工作台需要启用 JavaScript。</noscript
+    ><input
+      id="manifest-picker"
+      type="file"
+      accept=".json,application/json"
+      hidden
+    /><input
+      id="directory-picker"
+      type="file"
+      webkitdirectory
+      multiple
+      hidden
+    />
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
