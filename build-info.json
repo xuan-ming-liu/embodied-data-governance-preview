@@ -1,9 +1,29 @@
 {
   "version": "0.3.0",
-  "sourceRevision": "d764831",
+  "sourceRevision": "7778fa2",
   "sourceDirty": false,
-  "generatedAt": "2026-12-13T14:20:05.650Z",
+  "generatedAt": "2026-12-13T14:25:03.261Z",
   "files": [
+    {
+      "path": "README.md",
+      "sha256": "af36e861d0ba743ac443baa32dcbcb7a6eaa8b7dbb799deca71be06a88b28fa1"
+    },
+    {
+      "path": "assets/readme/catalog.jpg",
+      "sha256": "b342d1f33149d96cfd1edc90045a56ceafca9ecd51cd027983a62a1809f8c342"
+    },
+    {
+      "path": "assets/readme/episode.jpg",
+      "sha256": "a895d04d1504477a825d0659936d373d4d3c5449f8cfa81eff7ae4ce31210b34"
+    },
+    {
+      "path": "assets/readme/processing.jpg",
+      "sha256": "bc3233ce920dd16d15eaf63abdde5b8fdd3a5727381b718307f6cf477bee8828"
+    },
+    {
+      "path": "assets/readme/quality.jpg",
+      "sha256": "e4882676e7588238d0323ca13369fea2f833ae04654f36ae2227de510aa9c518"
+    },
     {
       "path": "index.html",
       "sha256": "72b0d07240c6665a80c70c2f6abacf943294b8bd78b57fdce91003be334aa008"
