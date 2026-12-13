@@ -1,8 +1,8 @@
 {
   "version": "0.3.0",
-  "sourceRevision": "38aeb0b",
+  "sourceRevision": "d764831",
   "sourceDirty": false,
-  "generatedAt": "2026-12-13T12:15:36.066Z",
+  "generatedAt": "2026-12-13T14:20:05.650Z",
   "files": [
     {
       "path": "index.html",
@@ -102,7 +102,7 @@
     },
     {
       "path": "src/ui/catalog.js",
-      "sha256": "1641d25d36b286c8d28f378f9e2f85999cf8e7bb442d2683f8800504ac0e0823"
+      "sha256": "72704cee43e258118e19c27ec7937f094a59c71b4287f665660380f4dd7fa6ef"
     },
     {
       "path": "src/ui/components.js",
@@ -110,7 +110,7 @@
     },
     {
       "path": "src/ui/datasets.js",
-      "sha256": "dce69017232aa42d959db854768edea4548290ac1636a0c14e973847f19156d1"
+      "sha256": "e1d18988ca63578489cb675129eeba79ebed391563c66ad1328abc8ad4b26655"
     },
     {
       "path": "src/ui/dialogs.js",
@@ -126,7 +126,7 @@
     },
     {
       "path": "src/ui/layout.js",
-      "sha256": "e9ccea99e3285741275932cf4ae8985defde4708f4762432709d4e6f59db44bf"
+      "sha256": "7076993fd30d40321c7d5277793bfb29730654b8a5c67d0311d946868595141b"
     },
     {
       "path": "src/ui/player.js",
