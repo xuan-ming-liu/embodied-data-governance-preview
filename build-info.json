@@ -1,12 +1,12 @@
 {
   "version": "0.3.0",
-  "sourceRevision": "86b3f76",
+  "sourceRevision": "6de4164",
   "sourceDirty": false,
-  "generatedAt": "2026-12-15T13:14:18.010Z",
+  "generatedAt": "2026-12-15T14:24:43.906Z",
   "files": [
     {
       "path": "README.md",
-      "sha256": "154072a319a5df86be861cdb5a5a20b7422693bfe4647dbed7e943fde1b5833f"
+      "sha256": "b6d6542473434be9fc00166a640533cb8d7d81bb65e9e66d47f12694fffbc7b2"
     },
     {
       "path": "assets/readme/catalog.jpg",
@@ -30,7 +30,7 @@
     },
     {
       "path": "src/app.js",
-      "sha256": "871e18e617db871c2a30f98419bd2f58d34716c24de300faf5459889ad391f8e"
+      "sha256": "c0636f2733fade332d5275bf3830313ae4fc942f32f49133cc9f561a97e741db"
     },
     {
       "path": "src/application/context.js",
@@ -50,7 +50,7 @@
     },
     {
       "path": "src/application/controllers/images.js",
-      "sha256": "5dee6b5f6253a2b2e689963daf2dc2933786bc0c1e4ff435b4c31e91fb1fb108"
+      "sha256": "d4023b0235cc80a3004d937799b7fd9cc9081686feb3a1689a79161373d76d89"
     },
     {
       "path": "src/application/controllers/tasks.js",
@@ -58,19 +58,19 @@
     },
     {
       "path": "src/application/controllers/versions.js",
-      "sha256": "7d1ce0fb1684e4df08f70ac8e5ece29e194888a6ba67ce55f9755dd4517829c5"
+      "sha256": "48b0e17bdb3f3b2e3a809606481b7d3e2bfd805e23762be12b99dea598458abc"
     },
     {
       "path": "src/application/events.js",
-      "sha256": "a70ce6a3182b694274e18cdb8f28054f39b31a4ac15aae1ee47e66eefbaabfe4"
+      "sha256": "f0caa5a51855d587fde5be2b1fcfa5cf7acfac8e04ef5c6ca8803b6da0f89d76"
     },
     {
       "path": "src/application/forms.js",
-      "sha256": "55fc376a9ea13de679fbc8b45aaf97e8c2dd8f4a03b4a4ab891e988b9a7db765"
+      "sha256": "77e79f54be288a9ed972dd670e3ab2c7244a15c72526799b4ccbc1cfd6661ba1"
     },
     {
       "path": "src/application/renderer.js",
-      "sha256": "da2faec08bfc552071395904d7645e91b3a6e13fe8985048d8a70335b04f9300"
+      "sha256": "672b0aa5fa8c554c94663802c1979557c2bb624ed58280c3dda5bb1019a9f08b"
     },
     {
       "path": "src/application/router.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "src/domain/import.js",
-      "sha256": "cce1cc5208e53416feb4570a99978d41ab40beb97ab4dea6fef71195e3f0a451"
+      "sha256": "14458e80989f97e13c944057fca53d9dfa91ec55411878bdff6d4a9088f3cafd"
     },
     {
       "path": "src/domain/legacy-state.js",
@@ -125,8 +125,12 @@
       "sha256": "cab7cc9b5df94e0a4bc18989b9eeffd749e7cf5d59884855f31d373c703adb0e"
     },
     {
+      "path": "src/domain/version-diff.js",
+      "sha256": "b0a0b8747c520d30725b99ae2f0df01491fd74d79d1dcb393c70c95bd9122244"
+    },
+    {
       "path": "src/domain/versions.js",
-      "sha256": "891ef7f8e64f36633fb0428bf4404190513d33d7aee12dcce79b16b5330b7fe3"
+      "sha256": "7eddbd544fe96c1c3d4f29543197b4e9f844665401b0d6c24507f361e39031d8"
     },
     {
       "path": "src/domain/workspace.js",
@@ -134,7 +138,7 @@
     },
     {
       "path": "src/services/files.js",
-      "sha256": "fcea9db0e28ad809e37a446b1fa5bdc29999508b1253f7425fd0c4ca162d06d8"
+      "sha256": "94e1bf3f5ccb91708f1cc13a7f8506276a6b2f86e6b60faa12a7ce10823972a2"
     },
     {
       "path": "src/services/version-files.js",
@@ -150,7 +154,7 @@
     },
     {
       "path": "src/styles.css",
-      "sha256": "c20f1b53fd353978eee4b26e5a5d37275079cdd9b69230136dc17bec355cea50"
+      "sha256": "4993ed340b30b12cceb5bf54f89e0abd3ee9ba5c93269f61a9c4f9f593fd1652"
     },
     {
       "path": "src/ui/catalog.js",
@@ -166,7 +170,7 @@
     },
     {
       "path": "src/ui/dialogs.js",
-      "sha256": "a3079e978f8395300fc77f1f7809d88f2ed497bc94c6cdbf61d74d81ac8d0fe9"
+      "sha256": "214bc4472a4f14477843c4110f55e4da8b2fbff460e61aac5c8162f0a622128c"
     },
     {
       "path": "src/ui/episode.js",
@@ -206,11 +210,15 @@
     },
     {
       "path": "src/ui/version-center.js",
-      "sha256": "8d223c45a27da3ae5d6c7c66a316b711cbe174e47b01bce72d0efa2edb0642fd"
+      "sha256": "1c93409d60b0cc6d2ec11469fdf6d77ec24daab4ff91f3012ba7b5a8f4812b84"
     },
     {
       "path": "src/ui/version-dialogs.js",
-      "sha256": "f1186bc0d5eb1c613c4c10961444494a6b535e1b4b6c0fb3d2bc228612c6f384"
+      "sha256": "91318516dae70fc62667a403e7b16675aee5fd532accf55498c197fd4842968f"
+    },
+    {
+      "path": "src/ui/version-diff.js",
+      "sha256": "38a9060bfb7470a5ba3532fff9f44f00a94146aa9ba24f6c8af940629c0defd7"
     }
   ]
 }
